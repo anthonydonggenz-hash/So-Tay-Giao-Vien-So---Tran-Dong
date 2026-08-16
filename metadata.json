@@ -1,0 +1,6 @@
+{
+  "name": "SỔ TAY GIÁO VIÊN SỐ - cùng Thầy Trần Đông",
+  "description": "Hệ điều hành sư phạm toàn diện cho giáo viên năm học 2026 cùng Thầy Trần Đông. Quản lý lớp, sổ điểm học tập, điểm ý thức, chế độ đang dạy, kho prompt AI, két dữ liệu JSON offline-first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
